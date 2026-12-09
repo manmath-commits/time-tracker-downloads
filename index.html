@@ -77,6 +77,9 @@
   .note { border-radius:14px; padding:14px 18px; font-size:15px; margin:0 36px 0 80px; background:#eef3f9; border:1px solid #d5e2f0; }
   .note.warn { background:#fdeeee; border-color:#f6cfd0; }
   .note b { display:block; margin-bottom:2px; }
+  .note ol.mini { margin:10px 0 10px; padding-left:22px; display:grid; gap:4px; }
+  .note ol.mini b, .note .mini-p b { display:inline; }
+  .mini-p { margin:0; padding-top:10px; border-top:1px solid #f0c4c5; }
   .sec--tail { display:grid; gap:14px; background:#fbfbfc; }
   .sec--tail .note { margin:0 0 0 44px; }
   details { border:1px solid var(--rule); border-radius:12px; padding:12px 16px; background:#fff; margin-left:44px; }
@@ -169,7 +172,14 @@
     </div>
     <div class="sec sec--tail">
       <div class="note warn"><b>Windows blocks it and there is no "Run anyway" button?</b>
-        Do not change your security settings. Ask IT to allow the tracker on your computer. This usually means Smart App Control is on.</div>
+        Smart App Control is on. It cannot allow a single app, so it has to be turned off before you install:
+        <ol class="mini">
+          <li>Click <b>Start</b>, type <b>Windows Security</b> and open it.</li>
+          <li>Choose <b>App &amp; browser control</b>, then <b>Smart App Control settings</b>.</li>
+          <li>Select <b>Off</b>.</li>
+          <li>Open the installer again.</li>
+        </ol>
+        <p class="mini-p"><b>Good to know:</b> this lowers protection for every app on the computer, not only the tracker. On most Windows versions you cannot turn it back on without resetting Windows. Do this only on a computer you use for work.</p></div>
       <div class="note"><b>No admin rights needed.</b> The installer sets the tracker up for your own account only.</div>
     </div>
   </section>
